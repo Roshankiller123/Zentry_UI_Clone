@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Zentry_UI_Clone/static/css/main.c44debf4.css",
+    "main.js": "/Zentry_UI_Clone/static/js/main.d3785d2a.js",
+    "static/media/circularweb-book.woff2": "/Zentry_UI_Clone/static/media/circularweb-book.5f7f3d61a321e3838310.woff2",
+    "static/media/robert-medium.woff2": "/Zentry_UI_Clone/static/media/robert-medium.5f632f71971868564bfa.woff2",
+    "static/media/robert-regular.woff2": "/Zentry_UI_Clone/static/media/robert-regular.f364893900ae10906b66.woff2",
+    "static/media/general.woff2": "/Zentry_UI_Clone/static/media/general.b71d5304967b1f1b09ae.woff2",
+    "static/media/zentry-regular.woff2": "/Zentry_UI_Clone/static/media/zentry-regular.3dc49676dd90e868b01b.woff2",
+    "index.html": "/Zentry_UI_Clone/index.html",
+    "main.c44debf4.css.map": "/Zentry_UI_Clone/static/css/main.c44debf4.css.map",
+    "main.d3785d2a.js.map": "/Zentry_UI_Clone/static/js/main.d3785d2a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c44debf4.css",
+    "static/js/main.d3785d2a.js"
+  ]
+}
